@@ -1,4 +1,6 @@
 # OPD Waiting-Time Dashboard
+**Live app:**
+https://opdwaitingtimedashboard-f7esrx7jr9lopqnza9sz68.streamlit.app/
 
 A dashboard that estimates patient waiting time in a hospital Outpatient Department (OPD) and compares staffing changes, using **synthetic data**.
 
